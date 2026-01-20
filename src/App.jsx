@@ -23,9 +23,9 @@ const App = () => {
       return <div key={idx} >
           <a href={elem.url} target='_blank'>
             <div className='h-40 w-50 overflow-hidden  rounded-xl object-cover bg-white'>
-            <img className='h-full w-full'
-            src={elem.download_url} alt={elem.author} />
-          </div>
+              <img className='h-full w-full'
+              src={elem.download_url} alt={elem.author} />
+            </div>
           </a>
       <h2 className='font-bold text-lg'>{elem.author}</h2>
       </div>
@@ -41,10 +41,10 @@ const App = () => {
         Get Data
       </button> */}
 
-      <div className='flex h-[90%] flex-wrap gap-4 p-2 sm:overflow-auto'>
+      <div className='flex h-[90%] flex-wrap gap-4 p-2  sm:overflow-auto'>
         {printUserData}
       </div>
-      <div className='flex justify-center gap-6 items-center p-4 '>
+      <div className='fixed bottom-0 left-0 w-full flex justify-center gap-6 items-center p-4 bg-black/90 backdrop-blur-md z-50 '>
         <button onClick={()=>{
           if (index>1) {
             setIndex(index-1)
